@@ -730,6 +730,11 @@ button,
 
 /* Mobile Phones (iPhone & Android) */
 @media (max-width: 760px) {
+  .spatial-glass,
+  .glass-panel {
+    backdrop-filter: blur(10px) saturate(135%);
+    -webkit-backdrop-filter: blur(10px) saturate(135%);
+  }
   .top-nav {
     top: max(12px, env(safe-area-inset-top));
     left: max(12px, env(safe-area-inset-left));
@@ -738,13 +743,15 @@ button,
     row-gap: 8px;
   }
   .brand-name {
-    font-size: 17px;
+    font-size: 18px;
   }
   .nav-pill-bar {
     order: 3;
     width: 100%;
     height: 40px;
+    padding: 4px 4px 4px 6px;
     justify-content: space-between;
+    gap: 4px;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
@@ -752,10 +759,19 @@ button,
   .nav-pill-bar::-webkit-scrollbar {
     display: none;
   }
+  .nav-segments {
+    flex: 1;
+    justify-content: space-between;
+  }
   .nav-link {
     font-size: 11.5px;
-    padding: 5px 9px;
+    padding: 5px 10px;
     white-space: nowrap;
+  }
+  .btn-360-circle {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
   }
   .spatial-status-pill {
     display: none;
@@ -764,42 +780,74 @@ button,
     width: 36px;
     height: 36px;
   }
+  /* Compact horizontal floating dock right above the bottom carousel (clears the 3D island!) */
   .left-controls {
-    left: max(10px, env(safe-area-inset-left));
+    left: 50%;
     top: auto;
-    bottom: calc(68px + env(safe-area-inset-bottom));
-    transform: none;
+    bottom: calc(60px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 8px;
+  }
+  .control-dock {
+    flex-direction: row;
+    padding: 4px 8px;
+    gap: 4px;
+  }
+  .ctrl-sep {
+    width: 1px;
+    height: 18px;
+    margin: 0 2px;
   }
   .ctrl-btn {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
   }
   .ctrl-btn::after {
     display: none;
+  }
+  .layers-popover {
+    min-width: 180px;
   }
   .landmark-panel {
     top: auto;
     left: max(12px, env(safe-area-inset-left));
     right: max(12px, env(safe-area-inset-right));
-    bottom: calc(66px + env(safe-area-inset-bottom));
+    bottom: calc(110px + env(safe-area-inset-bottom));
     width: auto;
-    max-height: 42dvh;
+    max-height: 40dvh;
     border-radius: 18px;
   }
   .panel-photo-wrap {
-    height: 120px;
+    height: 115px;
   }
   .bottom-carousel-wrap {
-    bottom: max(10px, env(safe-area-inset-bottom));
+    bottom: max(14px, env(safe-area-inset-bottom));
     max-width: calc(100vw - 20px - env(safe-area-inset-left) - env(safe-area-inset-right));
   }
   .carousel-card {
-    padding: 7px 12px;
-    font-size: 11.5px;
+    padding: 6px 11px;
+    font-size: 11px;
   }
   .hotspot-pin {
-    font-size: 10px;
-    padding: 4px 8px;
+    font-size: 8.5px;
+    padding: 3px 6px;
+    gap: 3px;
+    border-radius: 7px;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(28, 27, 26, 0.86);
+  }
+  .hotspot-pin::after {
+    bottom: -4px;
+    border-left-width: 4px;
+    border-right-width: 4px;
+    border-top-width: 4px;
+  }
+  .hotspot-dot {
+    width: 5px;
+    height: 5px;
   }
 }
 

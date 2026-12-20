@@ -201,13 +201,18 @@ export default function MumbaiExperience({
   showLayers,
   onSceneReady,
 }) {
+  const isMobile =
+    typeof window !== 'undefined' &&
+    (window.innerWidth <= 820 || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent));
+
   return (
     <Canvas
-      shadows="percentage"
-      dpr={[1, 2]}
+      shadows={isMobile ? true : 'percentage'}
+      dpr={isMobile ? [1, 1.35] : [1, 2]}
       camera={{ position: DEFAULT_CAM.pos, fov: 40, near: 0.5, far: 500 }}
       gl={{
-        antialias: true,
+        antialias: !isMobile,
+        powerPreference: 'high-performance',
         toneMapping: THREE.ACESFilmicToneMapping,
         toneMappingExposure: 1.12,
       }}
@@ -226,8 +231,8 @@ export default function MumbaiExperience({
         intensity={isNight ? 1.3 : 3.15}
         color={isNight ? '#b8d4ff' : '#ffdfb0'}
         castShadow
-        shadow-mapSize={[4096, 4096]}
-        shadow-radius={3.5}
+        shadow-mapSize={isMobile ? [1024, 1024] : [4096, 4096]}
+        shadow-radius={isMobile ? 2 : 3.5}
         shadow-camera-near={10}
         shadow-camera-far={200}
         shadow-camera-left={-65}
@@ -255,6 +260,8 @@ export default function MumbaiExperience({
         <MumbaiTraffic visible={showLayers.traffic} isNight={isNight} />
         <ContactShadows
           position={[0, 0.06, 0]}
+          frames={1}
+          resolution={isMobile ? 256 : 512}
           opacity={isNight ? 0.5 : 0.36}
           scale={110}
           blur={2.2}
