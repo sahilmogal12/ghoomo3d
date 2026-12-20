@@ -87,6 +87,22 @@ function ProximityAudio() {
   return null;
 }
 
+function ResponsiveCamera() {
+  const { camera, size } = useThree();
+
+  useEffect(() => {
+    const aspect = size.width / Math.max(1, size.height);
+    // Widen FOV slightly on narrow portrait phones (iPhone/Android) so the island stays framed
+    const targetFov = aspect < 0.75 ? 58 : aspect < 1.0 ? 50 : aspect > 2.0 ? 38 : 40;
+    if (camera.fov !== targetFov) {
+      camera.fov = targetFov;
+      camera.updateProjectionMatrix();
+    }
+  }, [camera, size.width, size.height]);
+
+  return null;
+}
+
 function CameraRig({ selectedLandmark, resetTrigger, zoomDelta, controlMode, autoRotate }) {
   const { camera } = useThree();
   const controlsRef = useRef();
@@ -166,6 +182,10 @@ function CameraRig({ selectedLandmark, resetTrigger, zoomDelta, controlMode, aut
         MIDDLE: THREE.MOUSE.DOLLY,
         RIGHT: THREE.MOUSE.PAN,
       }}
+      touches={{
+        ONE: controlMode === 'pan' ? THREE.TOUCH.PAN : THREE.TOUCH.ROTATE,
+        TWO: THREE.TOUCH.DOLLY_PAN,
+      }}
     />
   );
 }
@@ -244,6 +264,7 @@ export default function MumbaiExperience({
         />
       </Suspense>
 
+      <ResponsiveCamera />
       <CameraRig
         selectedLandmark={selectedLandmark}
         resetTrigger={resetTrigger}
