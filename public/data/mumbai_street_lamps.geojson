@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T02:59:24Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/13514277020",
+      "properties": {
+        "@id": "node/13514277020",
+        "highway": "street_lamp",
+        "lamp_mount": "bent_mast",
+        "lamp_type": "led",
+        "light:count": "2",
+        "light:direction": "294",
+        "support": "pole"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320534,
+          18.932809
+        ]
+      }
+    }
+  ]
+}

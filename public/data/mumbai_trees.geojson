@@ -1,0 +1,508 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T02:59:24Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/2174010786",
+      "properties": {
+        "@id": "node/2174010786",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.832237,
+          18.9347813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010791",
+      "properties": {
+        "@id": "node/2174010791",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320406,
+          18.9348731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010794",
+      "properties": {
+        "@id": "node/2174010794",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8316501,
+          18.9349774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010799",
+      "properties": {
+        "@id": "node/2174010799",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8325856,
+          18.9353865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010802",
+      "properties": {
+        "@id": "node/2174010802",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.831617,
+          18.9354428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010805",
+      "properties": {
+        "@id": "node/2174010805",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320869,
+          18.9354637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010810",
+      "properties": {
+        "@id": "node/2174010810",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.833263,
+          18.9355653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010813",
+      "properties": {
+        "@id": "node/2174010813",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8310455,
+          18.9356014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010815",
+      "properties": {
+        "@id": "node/2174010815",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8322827,
+          18.9356237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010818",
+      "properties": {
+        "@id": "node/2174010818",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8325891,
+          18.9357291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010822",
+      "properties": {
+        "@id": "node/2174010822",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8329276,
+          18.9357395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010826",
+      "properties": {
+        "@id": "node/2174010826",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8322,
+          18.935758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010829",
+      "properties": {
+        "@id": "node/2174010829",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8326031,
+          18.9358501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010833",
+      "properties": {
+        "@id": "node/2174010833",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8308602,
+          18.9358748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010842",
+      "properties": {
+        "@id": "node/2174010842",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8322505,
+          18.9359962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010845",
+      "properties": {
+        "@id": "node/2174010845",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8318449,
+          18.9360007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010848",
+      "properties": {
+        "@id": "node/2174010848",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320237,
+          18.9360487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010851",
+      "properties": {
+        "@id": "node/2174010851",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8311294,
+          18.9360522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010854",
+      "properties": {
+        "@id": "node/2174010854",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.831901,
+          18.9361394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010858",
+      "properties": {
+        "@id": "node/2174010858",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8324424,
+          18.9361586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010862",
+      "properties": {
+        "@id": "node/2174010862",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8316335,
+          18.9361645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010866",
+      "properties": {
+        "@id": "node/2174010866",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8330072,
+          18.9362751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010870",
+      "properties": {
+        "@id": "node/2174010870",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8319067,
+          18.9364117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010874",
+      "properties": {
+        "@id": "node/2174010874",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8312574,
+          18.9364404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010878",
+      "properties": {
+        "@id": "node/2174010878",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8327643,
+          18.9366887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010882",
+      "properties": {
+        "@id": "node/2174010882",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8323747,
+          18.9368043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2174010884",
+      "properties": {
+        "@id": "node/2174010884",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8324378,
+          18.9370644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2805597169",
+      "properties": {
+        "@id": "node/2805597169",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8362386,
+          18.9442694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11456239686",
+      "properties": {
+        "@id": "node/11456239686",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8216085,
+          18.9295706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12298890611",
+      "properties": {
+        "@id": "node/12298890611",
+        "name": "Banyan",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8360586,
+          18.9324074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13508793330",
+      "properties": {
+        "@id": "node/13508793330",
+        "natural": "tree"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8341788,
+          18.9321112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514277022",
+      "properties": {
+        "@id": "node/13514277022",
+        "natural": "tree",
+        "species": "Ficus religiosa",
+        "species:wikidata": "Q3071706"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320642,
+          18.9328516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13515415260",
+      "properties": {
+        "@id": "node/13515415260",
+        "natural": "tree",
+        "species": "Ficus religiosa",
+        "species:wikidata": "Q3071706"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8291475,
+          18.9329573
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T03:02:34Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/207376637",
+      "properties": {
+        "@id": "way/207376637",
+        "building": "yes",
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8338414,
+              18.9409379
+            ],
+            [
+              72.8337754,
+              18.9408482
+            ],
+            [
+              72.8339054,
+              18.9407626
+            ],
+            [
+              72.8339714,
+              18.9408523
+            ],
+            [
+              72.8338414,
+              18.9409379
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

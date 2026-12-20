@@ -1,0 +1,1832 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T03:01:26Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/158253052",
+      "properties": {
+        "@id": "way/158253052",
+        "building": "retail",
+        "name": "Galeries Lafayette",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8344188,
+              18.9306915
+            ],
+            [
+              72.8344188,
+              18.9304989
+            ],
+            [
+              72.8344417,
+              18.9304664
+            ],
+            [
+              72.8345995,
+              18.9304664
+            ],
+            [
+              72.8345995,
+              18.9304361
+            ],
+            [
+              72.8347643,
+              18.930434
+            ],
+            [
+              72.8347849,
+              18.9306353
+            ],
+            [
+              72.8347323,
+              18.9306872
+            ],
+            [
+              72.8344188,
+              18.9306915
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/852044662",
+      "properties": {
+        "@id": "way/852044662",
+        "building": "yes",
+        "name": "admin dept",
+        "shop": "department_store"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.8319758,
+              18.9436632
+            ],
+            [
+              72.8320531,
+              18.9436024
+            ],
+            [
+              72.8321239,
+              18.9436714
+            ],
+            [
+              72.8320509,
+              18.943716
+            ],
+            [
+              72.8319758,
+              18.9436632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1468016394",
+      "properties": {
+        "@id": "way/1468016394",
+        "building": "yes",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.832591,
+              18.9318246
+            ],
+            [
+              72.8328693,
+              18.9317767
+            ],
+            [
+              72.8328964,
+              18.9319174
+            ],
+            [
+              72.8326181,
+              18.9319653
+            ],
+            [
+              72.832591,
+              18.9318246
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/669266128",
+      "properties": {
+        "@id": "node/669266128",
+        "name": "Akbarallys",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8325032,
+          18.9321443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1033530554",
+      "properties": {
+        "@id": "node/1033530554",
+        "name": "Paris Bakery",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8262529,
+          18.9445101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1056702145",
+      "properties": {
+        "@id": "node/1056702145",
+        "name": "Sarvodaya",
+        "name:en": "Sarvodaya",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8270605,
+          18.9334222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1286194537",
+      "properties": {
+        "@id": "node/1286194537",
+        "name": "Fort Hairdresser",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8333911,
+          18.9349748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1332565534",
+      "properties": {
+        "@id": "node/1332565534",
+        "brand": "Oxford Bookstore",
+        "brand:wikidata": "Q7115252",
+        "name": "Oxford Bookstore",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8275099,
+          18.9295514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1541857830",
+      "properties": {
+        "@id": "node/1541857830",
+        "name": "Iran Air",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8239451,
+          18.9339735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1973422759",
+      "properties": {
+        "@id": "node/1973422759",
+        "addr:housename": "Dhannur Building",
+        "addr:street": "Sayed Abdullah Brevi Road",
+        "name": "Strand Book Stall",
+        "shop": "books",
+        "source": "local_knowledge",
+        "website": "http://www.strandbookstall.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.83481,
+          18.934187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2166773417",
+      "properties": {
+        "@id": "node/2166773417",
+        "addr:city": "Fort",
+        "addr:housenumber": "210",
+        "addr:postcode": "400001",
+        "addr:street": "Dr Dadabhai Naoroji Road",
+        "name": "Contemporary Arts & Crafts",
+        "operator": "Independent",
+        "shop": "craft",
+        "start_date": "1960s"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8338777,
+          18.9369702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2166813791",
+      "properties": {
+        "@id": "node/2166813791",
+        "shop": "kiosk",
+        "shop:type": "cigarette, public telephone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8339371,
+          18.937583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2189176389",
+      "properties": {
+        "@id": "node/2189176389",
+        "name": "Khadi Bhavan",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8328217,
+          18.9348682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2189176392",
+      "properties": {
+        "@id": "node/2189176392",
+        "shop": "kiosk",
+        "shop:type": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8315342,
+          18.9332116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2189176393",
+      "properties": {
+        "@id": "node/2189176393",
+        "shop": "kiosk",
+        "shop:type": "sandwich"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8317684,
+          18.9334153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3366103248",
+      "properties": {
+        "@id": "node/3366103248",
+        "addr:city": "Mumbai",
+        "addr:housename": "Kakkad Arcade",
+        "addr:postcode": "400020",
+        "addr:street": "New Marine Lines",
+        "brand": "Monginis",
+        "brand:wikidata": "Q6899504",
+        "diet:vegetarian": "yes",
+        "name": "Monginis",
+        "name:bn": "মনজিনিস",
+        "name:en": "Monginis",
+        "payment:cash": "yes",
+        "shop": "pastry",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8275924,
+          18.9414069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3413851445",
+      "properties": {
+        "@id": "node/3413851445",
+        "description": "Authorized Booking Agent for KTCL",
+        "fixme": "location",
+        "name": "Kadamba Transport Corporation",
+        "phone": "98190 49730",
+        "phone2": "99691 20888",
+        "shop": "travel_agency",
+        "website": "http://goakadamba.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8311921,
+          18.9424345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4133880897",
+      "properties": {
+        "@id": "node/4133880897",
+        "check_date": "2026-08-17",
+        "name": "Kitab Khana",
+        "name:en": "Kitab Khana",
+        "name:gu": "કિતાબ ખાના",
+        "name:hi": "किताब खाना",
+        "name:mr": "किताब खाना",
+        "name:ur": "کتاب خانہ",
+        "shop": "books",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8318427,
+          18.9320612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4335227603",
+      "properties": {
+        "@id": "node/4335227603",
+        "name": "various at dhobi talao ",
+        "shop": "furniture",
+        "website": "https://www.variousatdhobitalao.in/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8278498,
+          18.9419523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4418659495",
+      "properties": {
+        "@id": "node/4418659495",
+        "addr:housenumber": "53/55 Shop No.4",
+        "addr:postcode": "400001",
+        "addr:street": "M Mehta Road",
+        "name:en": "Jay Enterprises",
+        "opening_hours": "Mo-Sa 09:30-20:00",
+        "phone": "+912222662362",
+        "shop": "books"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8365776,
+          18.9371397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4510009790",
+      "properties": {
+        "@id": "node/4510009790",
+        "name:en": "Chandni travels",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8316171,
+          18.9421671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4532364890",
+      "properties": {
+        "@id": "node/4532364890",
+        "name": "Bombino Express",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.83208,
+          18.9342138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4555739390",
+      "properties": {
+        "@id": "node/4555739390",
+        "addr:housenumber": "7",
+        "addr:postcode": "400020",
+        "addr:street": "7, jamshedji Tata Road",
+        "internet_access": "wlan",
+        "name:en": "Shaman Wheels Pvt Ltd",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8272323,
+          18.9309515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4561578291",
+      "properties": {
+        "@id": "node/4561578291",
+        "name:en": "Western Railway Passenger Reservation Centre",
+        "name:ru": "ЖД билеты по туристической квоте",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8280174,
+          18.9345745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4789104622",
+      "properties": {
+        "@id": "node/4789104622",
+        "addr:housenumber": "67/69",
+        "addr:street": "Maharshi Karve Road",
+        "name:en": "Tatva Day Spa",
+        "opening_hours": "Mo-Su 09:30-21:00",
+        "phone": "+919819353276",
+        "shop": "beauty"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8259017,
+          18.9430566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4803494925",
+      "properties": {
+        "@id": "node/4803494925",
+        "addr:city": "Mumbai",
+        "addr:housenumber": "61",
+        "addr:postcode": "400001",
+        "addr:street": "Sir Pheroze Shah Mehta Road",
+        "name": "Apna Bazar Co-operative",
+        "operator": "Mumbai Kamgar Madhyawarti Grahak Sahakari Sanstha Maryadit",
+        "organic": "yes",
+        "shop": "supermarket",
+        "website": "https://www.apnabazarstores.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8360075,
+          18.9342708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4810053222",
+      "properties": {
+        "@id": "node/4810053222",
+        "brand": "Theobroma",
+        "brand:wikidata": "Q124374469",
+        "check_date": "2026-03-12",
+        "delivery": "yes",
+        "name": "Theobroma",
+        "name:en": "theobroma",
+        "shop": "pastry",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8321011,
+          18.930186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4985238921",
+      "properties": {
+        "@id": "node/4985238921",
+        "name:en": "Bungalow 8",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8248432,
+          18.9397134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6180761785",
+      "properties": {
+        "@id": "node/6180761785",
+        "name:en": "ASHAPURA TRAVELS AGENCY",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837036,
+          18.9383618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6987044085",
+      "properties": {
+        "@id": "node/6987044085",
+        "name:en": "Himalaya fine art",
+        "phone": "07045254085",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8346441,
+          18.9446369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6994505987",
+      "properties": {
+        "@id": "node/6994505987",
+        "check_date": "2026-03-12",
+        "name:en": "Art Lounge",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8321774,
+          18.9301981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7004045785",
+      "properties": {
+        "@id": "node/7004045785",
+        "addr:housenumber": "59 Kakkal Bldg.",
+        "addr:postcode": "400001",
+        "addr:street": "S Bahl Path",
+        "email": "hareramagems@gmail.com",
+        "name:en": "HARE RAMA Gems & Arts",
+        "name:ru": "HARE RAMA Gems & Arts",
+        "name:uk": "HARE RAMA Gems & Arts",
+        "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-14:00",
+        "phone": "+919819666288",
+        "shop": "jewelry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8373646,
+          18.9376496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9574663630",
+      "properties": {
+        "@id": "node/9574663630",
+        "addr:housenumber": "657",
+        "addr:street": "Jagannath Shankarsheth Marg",
+        "amenity": "cafe",
+        "check_date": "2026-08-17",
+        "diet:halal": "only",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Kyani & Co.",
+        "outdoor_seating": "no",
+        "payment:cards": "no",
+        "payment:cash": "only",
+        "phone": "+91 8928616793",
+        "shop": "bakery",
+        "start_date": "1904",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8287886,
+          18.9441069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10682480405",
+      "properties": {
+        "@id": "node/10682480405",
+        "addr:housenumber": "A4",
+        "addr:postcode": "400002",
+        "addr:street": "New Marine Lines",
+        "contact:facebook": "indiasomeday",
+        "contact:instagram": "indiasomeday",
+        "email": "thinkingindia@indiasomeday.com",
+        "level": "4",
+        "name": "इंडिया समदाय",
+        "name:en": "India Someday",
+        "opening_hours": "Mo-Sa 10:00-18:00",
+        "phone": "0091 90040 00812",
+        "shop": "travel_agency",
+        "website": "https://www.indiasomeday.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8276595,
+          18.9413665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11145671977",
+      "properties": {
+        "@id": "node/11145671977",
+        "air_conditioning": "yes",
+        "name": "Nature Basket",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.827528,
+          18.9294782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11375956174",
+      "properties": {
+        "@id": "node/11375956174",
+        "brand": "Pernia's",
+        "clothes": "traditional;women",
+        "name": "Pernia's Pop up studio",
+        "second_hand": "no",
+        "shop": "clothes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.832114,
+          18.9324984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11456384978",
+      "properties": {
+        "@id": "node/11456384978",
+        "brand": "Tata",
+        "brand:wikidata": "Q188514",
+        "name": "Pearl Mansion",
+        "shop": "car"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8266306,
+          18.9416002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11609360135",
+      "properties": {
+        "@id": "node/11609360135",
+        "check_date": "2026-03-12",
+        "name": "American Dry Fruits",
+        "shop": "sewing",
+        "website": "https://www.adfs.in/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.831481,
+          18.9300146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12293008893",
+      "properties": {
+        "@id": "node/12293008893",
+        "check_date": "2026-03-12",
+        "level": "0",
+        "name": "Unreserved Ticket",
+        "name:hi": "अनारक्षित टिकट",
+        "opening_hours": "Mo-Su 07:15-12:00, 12:20-14:30, 14:45-20:00, 20:20-22:30",
+        "ref": "8",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8359285,
+          18.9402333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12633513701",
+      "properties": {
+        "@id": "node/12633513701",
+        "addr:postcode": "400001",
+        "addr:street": "Bora Bazaar Street",
+        "name": "Smart Hosiery",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8352795,
+          18.9346362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12633513802",
+      "properties": {
+        "@id": "node/12633513802",
+        "addr:postcode": "400001",
+        "addr:street": "Veer Nariman Road",
+        "brand": "Cromā",
+        "brand:wikidata": "Q5187683",
+        "name": "Cromā",
+        "shop": "electronics"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8341942,
+          18.9322365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13464039886",
+      "properties": {
+        "@id": "node/13464039886",
+        "name": "Interio by Godrej",
+        "name:en": "Interio by Godrej",
+        "name:mr": "इंटेरियो बाय गोद्रेज",
+        "operator": "Godrej",
+        "shop": "interior_decoration"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8318661,
+          18.9370912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13464335885",
+      "properties": {
+        "@id": "node/13464335885",
+        "addr:housenumber": "351",
+        "mobile": "+91 98195 53035",
+        "name": "Prakash Florist",
+        "name:en": "Prakash Florist",
+        "name:mr": "प्रकाश फ्लोरिस्ट",
+        "phone": "0222 202 3611;022 2282 6179",
+        "shop": "florist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8323798,
+          18.9335707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13469711979",
+      "properties": {
+        "@id": "node/13469711979",
+        "check_date": "2026-03-12",
+        "level": "0",
+        "name": "Unreserved Ticket",
+        "name:hi": "अनारक्षित टिकट",
+        "opening_hours": "Mo-Su 00:00-7:15, 07:30-12:40, 13:00-15:15, 15:30-21:00, 21:20-23:45",
+        "ref": "7",
+        "shop": "ticket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8359257,
+          18.9402506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13469728502",
+      "properties": {
+        "@id": "node/13469728502",
+        "check_date": "2026-03-12",
+        "level": "0",
+        "name": "Unreserved Ticket",
+        "name:hi": "अनारक्षित टिकट",
+        "opening_hours": "Mo-Su 06:45-11:40, 12:00-14:15, 14:30-19:40, 20:00-22:15",
+        "ref": "6",
+        "shop": "ticket",
+        "wheelchair": "designated"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8359306,
+          18.940212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129564",
+      "properties": {
+        "@id": "node/13470129564",
+        "brand": "Vodafone Idea",
+        "brand:wikidata": "Q1656673",
+        "name": "Vodafone Idea",
+        "shop": "mobile_phone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8269424,
+          18.9333604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129572",
+      "properties": {
+        "@id": "node/13470129572",
+        "brand": "Breitling",
+        "brand:wikidata": "Q665740",
+        "name": "Breitling",
+        "name:en": "Breitling",
+        "name:mr": "ब्रेटलिंग",
+        "shop": "watches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8264092,
+          18.9334297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129574",
+      "properties": {
+        "@id": "node/13470129574",
+        "email": "print9619@gmail.com",
+        "mobile": "+91 96192 00639",
+        "name": "Globe Stationery & Xerox",
+        "name:en": "Globe Stationery & Xerox",
+        "name:mr": "ग्लोब स्टेशनरी आणि झेरॉक्स",
+        "shop": "copyshop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8258226,
+          18.933607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129576",
+      "properties": {
+        "@id": "node/13470129576",
+        "brand": "Omega",
+        "brand:wikidata": "Q659224",
+        "name": "Omega",
+        "shop": "watches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8256481,
+          18.9335371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129577",
+      "properties": {
+        "@id": "node/13470129577",
+        "name": "Forest Essentials Luxurious Ayurveda",
+        "name:en": "Forest Essentials Luxurious Ayurveda",
+        "name:mr": "फॉरेस्ट असेन्शलस् लक्झरीअस् आयुर्वेदा",
+        "shop": "cosmetics"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8255686,
+          18.9335432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129583",
+      "properties": {
+        "@id": "node/13470129583",
+        "name": "Nykaa Luxe",
+        "name:en": "Nykaa Luxe",
+        "name:mr": "नायका लक्स",
+        "shop": "cosmetics"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8241457,
+          18.9337662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129585",
+      "properties": {
+        "@id": "node/13470129585",
+        "name": "Beauty Art Dyers & Cleaners",
+        "name:en": "Beauty Art Dyers & Cleaners",
+        "name:mr": "ब्युटी आर्ट डायर्स अँड क्लीनर्स",
+        "shop": "dry_cleaning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8256326,
+          18.9331136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470129586",
+      "properties": {
+        "@id": "node/13470129586",
+        "name": "Kaysons",
+        "name:en": "Kaysons",
+        "name:mr": "केसन्स",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8258306,
+          18.9330891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514126759",
+      "properties": {
+        "@id": "node/13514126759",
+        "name": "RavRay inkjet and toner",
+        "shop": "printer_ink"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8327049,
+          18.9328553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514190517",
+      "properties": {
+        "@id": "node/13514190517",
+        "name": "Teekay's Shopping Center",
+        "name:en": "Teekay's Shopping Center",
+        "name:mr": "टीकेचे शॉपिंग सेंटर",
+        "shop": "mobile_phone_accessories"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.832734,
+          18.9321847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514195736",
+      "properties": {
+        "@id": "node/13514195736",
+        "brand": "Food Basics",
+        "brand:wikidata": "Q5465300",
+        "check_date": "2026-01-31",
+        "name": "Vithaldas & Co Mewawala",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:upi": "yes",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8342143,
+          18.9342466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514201449",
+      "properties": {
+        "@id": "node/13514201449",
+        "name": "Titan Eye+",
+        "opening_hours": "Mo-Su 10:30-21:00",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8320854,
+          18.932204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514201467",
+      "properties": {
+        "@id": "node/13514201467",
+        "brand": "Biba",
+        "brand:wikidata": "Q4902942",
+        "name": "Biba",
+        "name:en": "Biba",
+        "name:mr": "बिबा",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8326797,
+          18.9321692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514201468",
+      "properties": {
+        "@id": "node/13514201468",
+        "name": "चामड्याचे दुकान",
+        "name:en": "Leather Shoppe",
+        "name:mr": "चामड्याचे दुकान",
+        "shop": "leather"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8328354,
+          18.9321583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514203493",
+      "properties": {
+        "@id": "node/13514203493",
+        "name": "TITAN WORLD",
+        "shop": "watches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8318815,
+          18.9322165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514204629",
+      "properties": {
+        "@id": "node/13514204629",
+        "female": "yes",
+        "male": "yes",
+        "name": "The Barber Shop",
+        "shop": "hairdresser"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8324302,
+          18.9321652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514205367",
+      "properties": {
+        "@id": "node/13514205367",
+        "name": "Eros Collection",
+        "name:en": "Eros Collection",
+        "name:mr": "इरॉस संग्रह",
+        "shop": "mobile_phone_accessories"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8323128,
+          18.9321829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514205368",
+      "properties": {
+        "@id": "node/13514205368",
+        "name": "Om Enterprises",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8329489,
+          18.9323393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514206300",
+      "properties": {
+        "@id": "node/13514206300",
+        "check_date": "2026-01-31",
+        "name": "No-Mad",
+        "shop": "clothes",
+        "website": "https://no-mad.in"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8352682,
+          18.9329198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514210922",
+      "properties": {
+        "@id": "node/13514210922",
+        "brand": "Puma",
+        "brand:wikidata": "Q157064",
+        "name": "Puma",
+        "name:en": "puma",
+        "name:mr": "प्यूमा",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8327939,
+          18.932162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514218211",
+      "properties": {
+        "@id": "node/13514218211",
+        "name": "amisha kothari",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8353018,
+          18.9330971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514222758",
+      "properties": {
+        "@id": "node/13514222758",
+        "brand": "Foot Solutions",
+        "brand:wikidata": "Q69982369",
+        "healthcare:speciality": "pedorthist",
+        "name": "ARB Footwear",
+        "shoes": "orthopaedic",
+        "shop": "shoes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.832577,
+          18.9324076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514225345",
+      "properties": {
+        "@id": "node/13514225345",
+        "name": "Tasva",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8323778,
+          18.9324607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514227338",
+      "properties": {
+        "@id": "node/13514227338",
+        "amenity": "ice_cream",
+        "brand": "Baskin-Robbins",
+        "brand:wikidata": "Q584601",
+        "name": "Baskin-Robbins",
+        "shop": "pastry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8330527,
+          18.9323364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514228798",
+      "properties": {
+        "@id": "node/13514228798",
+        "brand": "Airtel",
+        "brand:wikidata": "Q854867",
+        "check_date": "2026-01-31",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "name": "Airtel",
+        "shop": "telecommunication"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8340496,
+          18.9340713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514237302",
+      "properties": {
+        "@id": "node/13514237302",
+        "brand": "Lenskart",
+        "brand:wikidata": "Q17068753",
+        "name": "lenskart",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8325265,
+          18.93243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514237454",
+      "properties": {
+        "@id": "node/13514237454",
+        "name": "amisha kothari",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8352856,
+          18.933094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514239614",
+      "properties": {
+        "@id": "node/13514239614",
+        "name": "Nearah",
+        "shop": "gift"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8328176,
+          18.9323559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514241822",
+      "properties": {
+        "@id": "node/13514241822",
+        "name": "Bombino Express",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8326857,
+          18.9323753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514243154",
+      "properties": {
+        "@id": "node/13514243154",
+        "brand": "Skechers",
+        "brand:wikidata": "Q2945643",
+        "name": "Skechers",
+        "shop": "shoes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8330376,
+          18.9320513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514250368",
+      "properties": {
+        "@id": "node/13514250368",
+        "name": "GO COLORS",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.833092,
+          18.9323281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514250413",
+      "properties": {
+        "@id": "node/13514250413",
+        "name": "Elite Shopping Centre",
+        "shop": "mall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8329359,
+          18.932119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514256545",
+      "properties": {
+        "@id": "node/13514256545",
+        "check_date": "2026-01-31",
+        "name": "Prabhat Stationery Stores",
+        "payment:cash": "yes",
+        "payment:upi": "yes",
+        "shop": "stationery",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8351706,
+          18.9336075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514256547",
+      "properties": {
+        "@id": "node/13514256547",
+        "name": "Adesh Computers",
+        "shop": "computer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8323923,
+          18.9329864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514257177",
+      "properties": {
+        "@id": "node/13514257177",
+        "name": "Sainath South Indian food",
+        "shop": "deli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8324445,
+          18.9329771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514257716",
+      "properties": {
+        "@id": "node/13514257716",
+        "baby_feeding": "no",
+        "changing_table": "no",
+        "clothes": "men;women",
+        "kids_area": "no",
+        "kids_area:fee": "no",
+        "kids_area:indoor": "no",
+        "kids_area:outdoor": "no",
+        "kids_area:supervised": "no",
+        "level": "0",
+        "name": "Duckback Millenium Impex",
+        "name:mr": "मिलेनियम इम्पेक्स",
+        "organic": "no",
+        "second_hand": "no",
+        "shop": "clothes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8321521,
+          18.9328274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514257717",
+      "properties": {
+        "@id": "node/13514257717",
+        "kids_area": "no",
+        "kids_area:fee": "no",
+        "kids_area:indoor": "no",
+        "kids_area:outdoor": "no",
+        "kids_area:supervised": "no",
+        "level": "0",
+        "name": "Phiroze M. Dastoor & Co.",
+        "name:mr": "फिरोज एम दस्तूर आणि कं",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "shop": "optician",
+        "start_date": "1904",
+        "website": "https://phirozedastoor.com/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8321375,
+          18.9327906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514262512",
+      "properties": {
+        "@id": "node/13514262512",
+        "name": "Kingly Shirts Snow White",
+        "shop": "clothes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8331339,
+          18.9323167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13514273301",
+      "properties": {
+        "@id": "node/13514273301",
+        "check_date": "2026-01-31",
+        "name": "Rajat Stationary And Xerox",
+        "payment:cash": "yes",
+        "payment:upi": "yes",
+        "shop": "stationery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8351674,
+          18.9337062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13542601501",
+      "properties": {
+        "@id": "node/13542601501",
+        "name": "Meher Colddrinks House",
+        "shop": "coffee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8348602,
+          18.9345408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575487201",
+      "properties": {
+        "@id": "node/13575487201",
+        "addr:housenumber": "210",
+        "addr:postcode": "400001",
+        "addr:street": "Wallace Street",
+        "check_date": "2026-02-18",
+        "level": "0",
+        "name:en": "Chimanlals",
+        "shop": "art",
+        "website": "https://www.chimanlals.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8336854,
+          18.9369792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14100567572",
+      "properties": {
+        "@id": "node/14100567572",
+        "name": "Thomas Cook",
+        "shop": "travel_agency"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8321997,
+          18.9342914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14100628923",
+      "properties": {
+        "@id": "node/14100628923",
+        "name": "Yazdani Bakery",
+        "name:en": "Yazdani Bakery",
+        "name:mr": "यजदानी बेकरी",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8336019,
+          18.9331806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14101252989",
+      "properties": {
+        "@id": "node/14101252989",
+        "brand": "Lenskart",
+        "brand:wikidata": "Q17068753",
+        "check_date": "2026-08-17",
+        "name": "Lenskart",
+        "shop": "optician"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.825926,
+          18.9307125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14411588377",
+      "properties": {
+        "@id": "node/14411588377",
+        "addr:city": "Mumbai",
+        "addr:housenumber": "305",
+        "addr:postcode": "400002",
+        "addr:street": "Dr Cawasji Hormusji Street",
+        "addr:suburb": "Marine Lines",
+        "email": "support@baycitypowerparts.com",
+        "level": "2",
+        "motorcycle:parts": "yes",
+        "motorcycle:sales": "no",
+        "name": "Baycity Power Parts",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "phone": "+91 98193 63634",
+        "shop": "motorcycle",
+        "website": "https://baycitypowerparts.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.825713,
+          18.9440703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14420101101",
+      "properties": {
+        "@id": "node/14420101101",
+        "name": "Star",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8264952,
+          18.9299196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14472485501",
+      "properties": {
+        "@id": "node/14472485501",
+        "addr:postcode": "400002",
+        "addr:street": "2, Rupa Ln, Chandan Wadi, Sonapur, Marine Lines, Dhobi Talao, Marine Lines",
+        "name": "Five Star Bakery",
+        "name:hi": "फाइव स्टार बेकरी",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.826646,
+          18.9446696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14487663501",
+      "properties": {
+        "@id": "node/14487663501",
+        "addr:postcode": "400001",
+        "addr:street": "Janmabhoomi Marg",
+        "level": "0",
+        "name": "PUSHPAM Antique WATCH REPAIRS & Sales CENTRE",
+        "shop": "antiques"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8334726,
+          18.9334379
+        ]
+      }
+    }
+  ]
+}
